@@ -16,7 +16,7 @@ export default function About() {
         <p>
           📧{' '}
           <a href="mailto:contact@mn-solution.dev" className="underline">
-            contact@mn-solution.dev
+            mnsolumatic@gmail.com
           </a>
         </p>
         <p>
